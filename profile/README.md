@@ -35,6 +35,8 @@ The model matters less than the context you give it.
 |---|---|
 | [outcome-ops-ai-assist](https://github.com/outcomeops/outcome-ops-ai-assist) | Context Engineering for AI-Assisted Development |
 | [react-ai-token-monitor](https://github.com/outcomeops/react-ai-token-monitor) | AI Token Monitor for Claude Code |
+| [awesome-enterprise-search](https://github.com/outcomeops/awesome-enterprise-search) | Curated list of enterprise search tools and resources |
+| [context-engineering](https://github.com/outcomeops/context-engineering) | Context Engineering patterns and practices |
 
 ### Learn More
 
